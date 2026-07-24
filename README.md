@@ -343,7 +343,3 @@ Age & Gender Prediction
 This project is developed for educational and research purposes.
 
 ---
-
-## 👩‍💻 Author
-**Aditi Jadkar**
-International Institute of Information Technology (I²IT), Pune
