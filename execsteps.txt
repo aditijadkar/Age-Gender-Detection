@@ -1,0 +1,15 @@
+Initially:
+
+cd C:\Users\jadka\Downloads\dlproj1\proj
+python -m venv dl_env
+dl_env\Scripts\activate
+pip install --upgrade pip
+pip install -r requirements.txt
+python train.py --dataset UTKFace --epochs 100
+streamlit run app.py
+
+When model already trained:
+
+cd C:\Users\jadka\Downloads\dlproj1\proj
+dl_env\Scripts\activate
+streamlit run app.py

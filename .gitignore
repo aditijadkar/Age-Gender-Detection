@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+dl_env/
+
+# VS Code
+.vscode/
+
+# Dataset
+UTKFace/
+
+# Logs
+logs/
+
+# OS Files
+.DS_Store
+Thumbs.db
